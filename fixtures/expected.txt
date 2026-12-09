@@ -1,0 +1,7 @@
+Production: MO-104 / TRAIL_BIKE
+Serial cutoff: BIKE-0003 (2 remaining)
+Components:
+  ALUMINIUM_TUBE 6
+  WHEEL 4
+Work orders:
+  FRAME_WELD 60 min

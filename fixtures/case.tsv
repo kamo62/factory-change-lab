@@ -1,0 +1,12 @@
+# Tab-separated offline case: record fields follow each record name.
+production MO-104 TRAIL_BIKE
+cutoff BIKE-0003
+serial BIKE-0001 complete
+serial BIKE-0002 complete
+serial BIKE-0003 pending
+serial BIKE-0004 pending
+bom TRAIL_BIKE FRAME 1
+bom TRAIL_BIKE WHEEL 2
+bom FRAME STEEL_TUBE 3
+substitute STEEL_TUBE ALUMINIUM_TUBE approved
+workorder FRAME_WELD FRAME 30
