@@ -1,0 +1,8 @@
+[package]
+name = "factory-change-lab"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline manufacturing-change impact starter using synthetic Odoo-shaped data"
+
+[dependencies]

@@ -1,0 +1,159 @@
+{
+  "_fixture_boundary": {
+    "envelope": "illustrative teaching wrapper; not an Odoo response field",
+    "synthetic_values": true,
+    "documented_fields": [
+      "product_qty",
+      "product_tmpl_id",
+      "product_id",
+      "bom_line_ids",
+      "bom_id",
+      "operation_id",
+      "move_raw_ids",
+      "workorder_ids",
+      "lot_producing_ids",
+      "move_id",
+      "quantity",
+      "lot_id",
+      "picked"
+    ],
+    "illustrative_fields": [
+      "serialCutoff",
+      "approvedSubstitute",
+      "workorderMinutesPerUnit",
+      "serialStatus"
+    ]
+  },
+  "request": {
+    "url": "/json/2/mrp.bom/search_read",
+    "body": {
+      "domain": [
+        [
+          "product_tmpl_id",
+          "=",
+          11
+        ]
+      ],
+      "fields": [
+        "id",
+        "product_qty",
+        "product_tmpl_id",
+        "bom_line_ids"
+      ],
+      "limit": 10
+    }
+  },
+  "synthetic_records": [
+    {
+      "model": "mrp.bom",
+      "id": 21,
+      "product_qty": 1.0,
+      "product_tmpl_id": [
+        11,
+        "Trail Bike"
+      ],
+      "bom_line_ids": [
+        31,
+        32
+      ]
+    },
+    {
+      "model": "mrp.bom.line",
+      "id": 31,
+      "bom_id": [
+        21,
+        "Trail Bike"
+      ],
+      "product_id": [
+        41,
+        "Frame"
+      ],
+      "product_qty": 1.0,
+      "operation_id": [
+        71,
+        "Frame weld"
+      ]
+    },
+    {
+      "model": "mrp.production",
+      "id": 81,
+      "product_id": [
+        11,
+        "Trail Bike"
+      ],
+      "product_qty": 4.0,
+      "bom_id": [
+        21,
+        "Trail Bike"
+      ],
+      "move_raw_ids": [
+        91
+      ],
+      "workorder_ids": [
+        101
+      ],
+      "lot_producing_ids": [
+        111,
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "model": "stock.move.line",
+      "id": 91,
+      "move_id": [
+        92,
+        "MO-104/FRAME"
+      ],
+      "product_id": [
+        41,
+        "Frame"
+      ],
+      "quantity": 2.0,
+      "lot_id": [
+        111,
+        "BIKE-0003"
+      ],
+      "picked": false
+    },
+    {
+      "model": "mrp.bom",
+      "id": 22,
+      "product_qty": 1.0,
+      "product_tmpl_id": [
+        41,
+        "Frame"
+      ],
+      "bom_line_ids": [
+        33
+      ]
+    },
+    {
+      "model": "mrp.bom.line",
+      "id": 32,
+      "bom_id": [
+        21,
+        "Trail Bike"
+      ],
+      "product_id": [
+        51,
+        "Wheel"
+      ],
+      "product_qty": 2.0
+    },
+    {
+      "model": "mrp.bom.line",
+      "id": 33,
+      "bom_id": [
+        22,
+        "Frame"
+      ],
+      "product_id": [
+        61,
+        "Steel tube"
+      ],
+      "product_qty": 3.0
+    }
+  ]
+}
